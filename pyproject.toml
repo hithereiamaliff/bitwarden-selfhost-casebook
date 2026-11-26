@@ -1,0 +1,9 @@
+[project]
+name = "bitwarden-selfhost-casebook"
+version = "0.1.0"
+description = "A self-hosted Bitwarden deployment runbook, a health check, and real self-hosting questions reproduced"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
